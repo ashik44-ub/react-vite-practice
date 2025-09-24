@@ -4,11 +4,10 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
-      <h1 className='font-bold text-2xl text-center'>hello</h1>
+      <h1 className='font-bold text-2xl text-center'>This is the app page</h1>
     </>
   )
 }
